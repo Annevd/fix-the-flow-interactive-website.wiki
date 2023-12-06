@@ -5,4 +5,13 @@ Iets wat ik nog zou kunnen toevoegen volgens haar is een extra wireframe voor ee
 
 ## Code/design review 6-12-2023
 
-Vandaag heb ik opnieuw feedback gekregen
+Vandaag heb ik opnieuw feedback gekregen van een tweedejaars.
+
+**Tips**
+
+- De optie van een boek verwijder misschien een pop up melding aangeven dat de boek is verwijderd of een animatie zodat de gebruiker begrijp dat de boek is verwijderd.
+
+- De userstory erbij schrijven.
+
+**Tops**
+- Mooie schets goed dat je met kleuren aangeeft waar de gebruiker interactie heeft.
