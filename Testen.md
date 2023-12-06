@@ -5,7 +5,7 @@ Iets wat ik nog zou kunnen toevoegen volgens haar is een extra wireframe voor ee
 
 ## Code/design review 6-12-2023
 
-Vandaag heb ik opnieuw feedback gekregen van een tweedejaars.
+Vandaag heb ik opnieuw feedback gekregen van een tweedejaars. Deze heb ik verwerkt en en mijn nieuwe ontwerp in de wiki gezet.
 
 **Tips**
 
