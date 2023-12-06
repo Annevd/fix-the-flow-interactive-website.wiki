@@ -9,7 +9,7 @@ Vandaag heb ik opnieuw feedback gekregen van een tweedejaars. Deze heb ik verwer
 
 **Tips**
 
-- De optie van een boek verwijder misschien een pop up melding aangeven dat de boek is verwijderd of een animatie zodat de gebruiker begrijp dat de boek is verwijderd.
+- De optie van een boek verwijderen, misschien een popup melding aangeven dat het boek is verwijderd of een animatie zodat de gebruiker begrijpt dat het boek is verwijderd.
 
 - De userstory erbij schrijven.
 
