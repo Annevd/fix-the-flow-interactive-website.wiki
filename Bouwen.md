@@ -1,1 +1,81 @@
-njb
+# Conventies
+
+Ik werk aan de hand van 5 gekozen code conventions uit [deze bron](https://google.github.io/styleguide/htmlcssguide.html). Daarnaast gebruik ik standaard een indentation van één tab.
+
+## 3.1.4 Multimedia Fallback:
+
+"For images that means use of meaningful alternative text (alt) and for video and audio transcripts and captions, if available."
+
+![Schermafbeelding 2023-10-09 104836](https://github.com/Annevd/the-client-website/assets/144004647/d582627b-e5f8-43af-8e2a-9901ba980ff8)
+
+## 3.2.1 General Formatting:
+
+"Use a new line for every block, list, or table element, and indent every such child element."
+
+![Schermafbeelding 2023-10-09 105127](https://github.com/Annevd/the-client-website/assets/144004647/e1cf6feb-094d-48dc-b33f-5aaa506b8a51)
+
+## 3.2.3 HTML Quotation Marks:
+
+"When quoting attributes values, use double quotation marks."
+
+![Schermafbeelding 2023-10-09 104836](https://github.com/Annevd/the-client-website/assets/144004647/7e1fabf7-e897-4fba-8a07-c46a112952f7)
+
+## 4.1.10 Leading 0's:
+
+"Put 0s in front of values or lengths between -1 and 1."
+
+![Schermafbeelding 2023-10-09 105525](https://github.com/Annevd/the-client-website/assets/144004647/37f1e9f2-cfe5-40e2-9de3-0c04aa4b2cc7)
+
+## 4.2.6 Selector and Declaration Separation:
+
+"Always start a new line for each selector and declaration."
+
+![Schermafbeelding 2023-10-09 105725](https://github.com/Annevd/the-client-website/assets/144004647/0fa36650-7aef-487c-83e9-4e149caf994d)
+
+# Process
+
+### 📆 6 december 2023
+
+Vandaag ben ik begonnen met het coderen van een user interaction. De bedoeling is dat als een gebruiker op de prullenbak klikt om een boek te verwijderen, dat de gebruiker eerst een waarschuwing krijgt om hier mee door te gaan of de actie te annuleren. Aan de hand van addEventListener, querySelector en getElementById  heb ik mijn javascript code geschreven.
+
+**De code gaat als volgt:**
+```JS
+// Hier definieer ik mijn variabelen waarmee ik de javascript code kan gaan schrijven
+
+const showButton = document.getElementById("button");    // hiermee selecteer ik de prullenbak waar je op kan klikken om de popup te openen
+const dialog = document.querySelector("dialog");    // hiermee selecteer ik de eerste popup/dialog
+const closeButton = document.getElementById("popup-close");    // hiermee selecteer ik de knop met "nee, annuleren" om uit de eerste popup te gaan
+const deleteButton = document.getElementById("popup-delete");    // hiermee selecteer ik de knop met "ja, verwijderen" om naar de volgende popup te gaan
+const dialogSuccess = document.getElementById("dialog-success");    // hiermee selecteer ik de volgende popup/dialog (succes melding)
+const closeButtonSuccess = document.getElementById("success-close");    // hiermee selecteer ik het kruisje om uit de popup te gaan
+
+
+
+
+// Opent de waarchuwing popup
+showButton.addEventListener("click", () => {
+  dialog.showModal(); //opent de popup als je op de prullenbak klikt
+  document.querySelector("body").classList.add("dont-scroll"); //toggled de class dat ervoor zorgt dat je in de popup niet kan scrollen
+});
+
+
+// Sluit de waarschuwing popup als gebruiker op nee klikt
+closeButton.addEventListener("click", () => {
+  dialog.close();
+  document.querySelector("body").classList.remove("dont-scroll"); // verwijderd de classlist zodat je weer kan scrollen
+});
+
+
+// Opent succesvolle melding als gebruiker op ja klikt
+deleteButton.addEventListener("click", () => {
+  dialog.close(); // sluit eerste popup
+  dialogSuccess.showModal(); // opent tweede popup
+} )
+
+
+// Sluit de succes melding als de gebruiker op het kruisje klikt
+closeButtonSuccess.addEventListener("click", () => {
+  dialogSuccess.close();
+  document.querySelector("body").classList.remove("dont-scroll"); // verwijderd de classlist zodat je weer kan scrollen
+})
+```
