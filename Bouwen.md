@@ -79,3 +79,9 @@ closeButtonSuccess.addEventListener("click", () => {
   document.querySelector("body").classList.remove("dont-scroll"); // verwijderd de classlist zodat je weer kan scrollen
 })
 ```
+
+In de code heb ik uitgelegd wat elk stukje code doet.
+
+**De popup ziet er vervolgens zo uit:**
+
+![Schermafbeelding 2023-12-06 161912](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/ae90461a-6ec4-4e1b-a857-6f994a92d6c0)
