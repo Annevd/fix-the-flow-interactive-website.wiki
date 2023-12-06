@@ -8,3 +8,7 @@ Na de feedback van een tweedejaars heb ik een nieuwe versie gemaakt die hopelijk
 Ik had nog geen feedback voor als een boek succesvol verwijderd was dus die heb ik toegevoegd, daarnaast heb ik het op A3 gemaakt zodat ik meer ruimte had de wireframes onder elkaar te zetten en de user story er bij te schrijven.
 
 ![IMG_8795](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/78098c0f-dcb4-4b91-b1df-e4345134df0c)
+
+Daarna heb ik alvast gekeken hoe ik het met JavaScript wellicht zou kunnen maken en heb ik dit ook erbij geschreven.
+
+![IMG_8797](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/8574d594-214a-4d8e-8716-fb126f7cbfe7)
