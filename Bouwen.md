@@ -85,3 +85,28 @@ In de code heb ik uitgelegd wat elk stukje code doet.
 **De popup ziet er vervolgens zo uit:**
 
 ![Schermafbeelding 2023-12-06 161912](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/ae90461a-6ec4-4e1b-a857-6f994a92d6c0)
+
+### 📆 6 december 2023
+
+De javascript die ik gister had geschreven werkte maar alleen voor de eerste delete button. 
+Nu heb ik ervoor gezorgd dat je door middel van een forEach loop op elke delete knop kan klikken. 
+
+Ik heb als eerste de variabele die die knop selecteert veranderd van een getElementById naar een document.querySelectorAll met de class name van de knop. Vervolgende heb ik het eerste stukje code om de popup te openen veranderd naar een forEach loop. 
+
+```JS
+const showButton = document.querySelectorAll(".delete-btn"); // hiermee selecteer ik alle 6 buttons
+const dialog = document.querySelector("dialog"); // hiermee selecteer ik de eerste popup/dialog
+const closeButton = document.getElementById("popup-close"); // hiermee selecteer ik de knop met "nee, annuleren" om uit de eerste popup te gaan
+const deleteButton = document.getElementById("popup-delete"); // hiermee selecteer ik de knop met "ja, verwijderen" om naar de volgende popup te gaan
+const dialogSuccess = document.getElementById("dialog-success"); // hiermee selecteer ik de volgende popup/dialog (succes melding)
+const closeButtonSuccess = document.getElementById("success-close"); // hiermee selecteer ik het kruisje om uit de popup te gaan
+
+
+// Openen waarchuwing popup
+showButton.forEach((button) => // forEach zorgt ervoor dat het door elke button met de class .delete-btn loopt zodat je op alle 6 prullenbakjes kan klikken
+button.addEventListener("click", () => {
+  dialog.showModal(); //opent de popup als je op de prullenbak klikt
+  document.querySelector("body").classList.add("dont-scroll"); //toggled de class dat ervoor zorgt dat je in de popup niet kan scrollen
+})
+);
+```
