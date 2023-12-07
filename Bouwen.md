@@ -117,3 +117,14 @@ Daarnaast heb ik een issue verwerkt over de consistentie van de leeslijst knoppe
 
 ![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/563d0992-4386-414c-8582-d899c5792143)
 ![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/29e88ca2-742f-4913-8f80-0cd076192b97)
+
+Ook heb ik de rode kleur van alle hovers veranderd naar twee andere secundaire kleuren:
+
+```CSS
+    --primary-color: #2C8EC2;
+    --secundary-color: #2A9077;
+```
+
+Tot slot heb ik het stukje tekst waar het aantal boeken dat op je leeslijst staat veranderd naar onder de aanbevolen boeken in plaats van in de knop zelf.
+
+![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/ba28e036-0925-4cce-ad4f-e124b824972d)
