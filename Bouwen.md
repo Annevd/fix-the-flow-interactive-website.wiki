@@ -91,7 +91,7 @@ In de code heb ik uitgelegd wat elk stukje code doet.
 De javascript die ik gister had geschreven werkte maar alleen voor de eerste delete button. 
 Nu heb ik ervoor gezorgd dat je door middel van een forEach loop op elke delete knop kan klikken. 
 
-Ik heb als eerste de variabele die die knop selecteert veranderd van een getElementById naar een document.querySelectorAll met de class name van de knop. Vervolgende heb ik het eerste stukje code om de popup te openen veranderd naar een forEach loop. 
+Ik heb als eerste de variabele die die knop selecteert veranderd van een getElementById naar een document.querySelectorAll met de class name van de knop. Vervolgende heb ik het eerste stukje code om de popup te openen veranderd naar een forEach loop zodat je op alle knoppen kan klikken.
 
 ```JS
 const showButton = document.querySelectorAll(".delete-btn"); // hiermee selecteer ik alle 6 buttons
