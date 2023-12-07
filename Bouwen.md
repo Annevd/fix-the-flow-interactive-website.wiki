@@ -110,3 +110,10 @@ button.addEventListener("click", () => {
 })
 );
 ```
+
+Daarnaast heb ik een issue verwerkt over de consistentie van de leeslijst knoppen. Deze heb ik nu gelijk aan de rest gemaakt.
+
+**Before/after:**
+
+![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/563d0992-4386-414c-8582-d899c5792143)
+![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/29e88ca2-742f-4913-8f80-0cd076192b97)
