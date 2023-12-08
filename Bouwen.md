@@ -128,3 +128,11 @@ Ook heb ik de rode kleur van alle hovers veranderd naar twee andere secundaire k
 Tot slot heb ik het stukje tekst waar het aantal boeken dat op je leeslijst staat veranderd naar onder de aanbevolen boeken in plaats van in de knop zelf.
 
 ![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/ba28e036-0925-4cce-ad4f-e124b824972d)
+
+
+## Bronnen
+
+* Tutorial [if you only know one thing about JavaScript, this is what I would recommend](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/)
+* [MDN QuerySelector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
+* [MDN ClassList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
+* [MDN addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
