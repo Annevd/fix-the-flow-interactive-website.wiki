@@ -89,6 +89,7 @@ closeButtonSuccess.addEventListener("click", () => {
 
 **Bronnen die ik voor deze code gebruikt heb:**
 * Tutorial [if you only know one thing about JavaScript, this is what I would recommend](https://css-tricks.com/video-screencasts/150-hey-designers-know-one-thing-javascript-recommend/)
+* [MDN ClassList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 * [MDN QuerySelector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
 * [MDN addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
 
