@@ -36,7 +36,7 @@ Ik werk aan de hand van 5 gekozen code conventions uit [deze bron](https://googl
 
 ### 📆 6 december 2023
 
-Vandaag ben ik begonnen met het coderen van een user interaction. De bedoeling is dat als een gebruiker op de prullenbak klikt om een boek te verwijderen, dat de gebruiker eerst een waarschuwing krijgt om hier mee door te gaan of de actie te annuleren. Aan de hand van addEventListener, querySelector en getElementById  heb ik mijn javascript code geschreven. 
+Vandaag ben ik begonnen met het coderen van een user interaction. De bedoeling is dat als een gebruiker op de prullenbak klikt om een boek te verwijderen, dat de gebruiker eerst een waarschuwing krijgt om hier mee door te gaan of de actie te annuleren. Aan de hand van addEventListener, querySelector, classList en getElementById  heb ik mijn javascript code geschreven. 
 
 In de code heb ik uitgelegd wat elk stukje code doet.
 
