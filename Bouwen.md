@@ -94,7 +94,7 @@ closeButtonSuccess.addEventListener("click", () => {
 * [MDN addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
 
 
-### 📆 6 december 2023
+### 📆 7 december 2023
 
 De javascript die ik gister had geschreven werkte maar alleen voor de eerste delete button. 
 Nu heb ik ervoor gezorgd dat je door middel van een forEach loop op elke delete knop kan klikken. 
