@@ -136,3 +136,11 @@ Ook heb ik de rode kleur van alle hovers veranderd naar twee andere secundaire k
 Tot slot heb ik het stukje tekst waar het aantal boeken dat op je leeslijst staat veranderd naar onder de aanbevolen boeken in plaats van in de knop zelf.
 
 ![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/ba28e036-0925-4cce-ad4f-e124b824972d)
+
+### 📆 12 december 2023
+
+Vandaag heb ik naar aanleiding van de feedback een homepagina gemaakt voor de leeslijsten. Vanaf hier kan je naar specifieke lijsten navigeren.
+Op mobile heb ik 4 leeslijst knoppen onder elkaar gezet met ```display: flex;``` en ```flex-direction: column```. Op grotere schermen heb ik met een ```display: grid;``` d.m.v 2 columns en 2 rijen de knoppen naast en onder elkaar gezet.
+
+![Schermafbeelding 2023-12-12 1441372](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/2644c460-810d-4eb2-a975-dc5c4c2a6afa)
+![Schermafbeelding 2023-12-12 144052](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/c979c506-0d33-4827-9af5-9f34c1436862)
