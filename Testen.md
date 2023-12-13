@@ -15,3 +15,13 @@ Vandaag heb ik opnieuw feedback gekregen van een tweedejaars. Deze heb ik verwer
 
 **Tops**
 - Mooie schets goed dat je met kleuren aangeeft waar de gebruiker interactie heeft.
+
+## HTML Validator 📆 6-12-2023
+
+Ik heb op elke pagina van mijn website een html validator uitgevoerd en de problemen opgelost.
+**Deze meldingen kreeg ik bij het testen van mijn pagina:**
+
+![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/f9ec1764-801d-4141-ab79-aaf801baa4bd)
+
+Dit heb ik opgelost door de ```<p>``` te veranderen in een ```<span>``` en de ```<section>``` in een ```<div>```.
+
