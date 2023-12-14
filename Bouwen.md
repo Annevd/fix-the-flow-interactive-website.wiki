@@ -144,3 +144,12 @@ Op mobile heb ik 4 leeslijst knoppen onder elkaar gezet met ```display: flex;```
 
 ![Schermafbeelding 2023-12-12 1441372](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/2644c460-810d-4eb2-a975-dc5c4c2a6afa)
 ![Schermafbeelding 2023-12-12 144052](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/c979c506-0d33-4827-9af5-9f34c1436862)
+
+### 📆 14 december 2023
+
+Ik ben gaan proberen om al mijn CSS popups te veranderen naar ```<dialog>``` met Javascript. Omdat ik best veel overlap met class names heb en meerdere popups heb die net iets anders zijn ben ik begonnen het te maken in codepen. Dit was goed gelukt, minus de styling.
+De HTML en CSS zijn vrijwel hetzelfde behalve dat het in plaats van een ```<div>``` een ```<dialog>``` is en op een paar andere dingen na. De Javascript werkt ook precies hetzelfde als bij de verwijderen interactie.
+
+Zie [hier](https://codepen.io/Annevd/pen/bGzyqbB) de link naar mijn codepen.
+
+Ik heb geprobeerd dit ook zo te bouwen in mijn daadwerkelijke code maar tot nu toe is dat nog niet gelukt. Ik krijg de styling niet voor elkaar en sommige dingen overlappen. Omdat ik heel veel regels code heb en ook best veel dubbele dingen vind ik het lastig om dit goed te optimaliseren. Mocht het deze sprint niet meer lukken, weet ik in ieder geval voor een volgende keer hoe ik wél een goede popup kan maken met ```<dialog>``` en Javascript in plaats van een ```<div>``` met CSS en Id's.
