@@ -5,4 +5,5 @@ Welcome to the fix-the-flow-interactive-website wiki!
 * [🔨 Bouwen](https://github.com/Annevd/fix-the-flow-interactive-website/wiki/Bouwen)
 * [📁 Integreren](https://github.com/Annevd/fix-the-flow-interactive-website/wiki/Integreren)
 * [🎮 Testen](https://github.com/Annevd/fix-the-flow-interactive-website/wiki/Testen)
+* [🏃‍♀️ Sprint review](https://github.com/Annevd/fix-the-flow-interactive-website/wiki/Sprint-review)
 * [DoD](https://github.com/Annevd/fix-the-flow-interactive-website/wiki/DoD)
