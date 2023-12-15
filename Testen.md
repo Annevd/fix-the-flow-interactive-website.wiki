@@ -29,6 +29,7 @@ Dit heb ik opgelost door de ```<p>``` te veranderen in een ```<span>``` en de ``
 ## User test 📆 15-12-2023
 
 ### 1. Maak een lijst met taken die je wilt testen
+
 1. Een boek van je leeslijst verwijderen.
 
 ### 2. Verander de taken in scenario's
@@ -37,5 +38,6 @@ Je zit thuis en wil graag een nieuw boek lezen. Je gaat je leeslijsten op jouw O
 
 ### 3. Proef-test de scenario's
 
+Ik heb mijn scenario laten lezen en testen door een medestudent. Het was voor haar duidelijk te volgen en het werkte zoals het hoort.
 
 ### 4. Test met gebruikers
