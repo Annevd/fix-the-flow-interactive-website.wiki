@@ -27,3 +27,15 @@ Ik heb op elke pagina van mijn website een html validator uitgevoerd en de probl
 Dit heb ik opgelost door de ```<p>``` te veranderen in een ```<span>``` en de ```<section>``` in een ```<div>```.
 
 ## User test 📆 15-12-2023
+
+### 1. Maak een lijst met taken die je wilt testen
+1. Een boek van je leeslijst verwijderen.
+
+### 2. Verander de taken in scenario's
+
+Je zit je leeslijsten op jouw OBA account door te kijken om te beslissen welk boek je de volgende keer wilt lezen. Je ziet een boek op de leeslijst die jouw interesse niet meer heeft. Je verwijdert het boek van je leeslijst. 
+
+### 3. Proef-test de scenario's
+
+
+### 4. Test met gebruikers
