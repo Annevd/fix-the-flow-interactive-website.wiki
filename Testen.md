@@ -33,7 +33,7 @@ Dit heb ik opgelost door de ```<p>``` te veranderen in een ```<span>``` en de ``
 
 ### 2. Verander de taken in scenario's
 
-Je zit je leeslijsten op jouw OBA account door te kijken om te beslissen welk boek je de volgende keer wilt lezen. Je ziet een boek op de leeslijst die jouw interesse niet meer heeft. Je verwijdert het boek van je leeslijst. 
+Je zit thuis en wil graag een nieuw boek lezen. Je gaat je leeslijsten op jouw OBA account doorkijken om te beslissen welk boek je wilt lezen. Je ziet een boek op de leeslijst die jouw interesse _niet_ meer heeft. Je verwijdert het boek van je leeslijst. 
 
 ### 3. Proef-test de scenario's
 
