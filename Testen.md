@@ -42,4 +42,9 @@ Ik heb mijn scenario laten lezen en testen door een medestudent. Het was voor ha
 
 ### 4. Test met gebruikers
 
-Tot slot heb ik mijn scenario laten testen door een gebruiker, een tweedejaars student.
+Tot slot heb ik mijn scenario laten testen door een gebruiker, een tweedejaars student. Ik heb haar aangemoedigd hardop te denken, dit waren de **resultaten:**
+
+Ten eerste zei ze dat ze overweldigd was na het voor het eerst zien van mijn pagina, waarom precies kon ze niet plaatsen. Ze wist echter wel meteen wat ze moest doen na het lezen van mijn scenario en kon daarna ook snel de verwijderknop van een boek vinden. Na het klikken van de verwijderknop was het duidelijk dat ze op "Ja, verwijderen" moest klikken. Na het klikken van deze knop was het ook duidelijk dat ze op het kruisje moest klikken om het venster weer te verlaten. 
+
+**Conclusie:**
+De pagina is misschien een beetje druk en overweldigend, maar de interactie werkte goed en was makkelijk om te vinden en gebruiken. Mijn geschreven scenario was duidelijk en ze wist meteen wat ze moest doen.
