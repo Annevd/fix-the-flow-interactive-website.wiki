@@ -26,4 +26,4 @@ Ik heb op elke pagina van mijn website een html validator uitgevoerd en de probl
 
 Dit heb ik opgelost door de ```<p>``` te veranderen in een ```<span>``` en de ```<section>``` in een ```<div>```.
 
-## User test 📆 14-12-2023
+## User test 📆 15-12-2023
