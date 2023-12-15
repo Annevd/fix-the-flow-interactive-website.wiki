@@ -41,3 +41,5 @@ Je zit thuis en wil graag een nieuw boek lezen. Je gaat je leeslijsten op jouw O
 Ik heb mijn scenario laten lezen en testen door een medestudent. Het was voor haar duidelijk te volgen en het werkte zoals het hoort.
 
 ### 4. Test met gebruikers
+
+Tot slot heb ik mijn scenario laten testen door een gebruiker, een tweedejaars student.
