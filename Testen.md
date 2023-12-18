@@ -53,18 +53,20 @@ De pagina is misschien een beetje druk en overweldigend, maar de interactie werk
 
 ![Feedforward](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/1a17750a-57fe-4b37-be06-231df6d6bcda)
 
-**Feedforward:**
+_**Feedforward:**_
 
 Ik heb meerdere feedforwards in mijn interactie. Om te beginnen het prullenbakje. Dit laat de gebruiker weten dat als ze op deze knop drukken, ze iets kunnen verwijderen. Vervolgens de knoppen "Ja, verwijderen" en "Nee, annuleren". Als de gebruiker op ja drukt, kun je verwachten dat je boek wordt verwijderd en als je op nee drukt, dat je terug gaat naar de homepagina. Tot slot het kruisje. De gebruiker kan hier verwachten dat als je op het kruisje drukt, je het venster verlaat.
 
-**Feedback:**
+_**Feedback:**_
 
 Nadat de gebruiker op "Ja, verwijderen" klikt krijgt de gebruiker feedback dat de actie gelukt is.
 
-**Progressive disclosure:**
+_**Progressive disclosure:**_
 
 Nadat de gebruiker op het prullenbakje klikt, verschijnt er een popup waarin de gebruiker kan kiezen tussen twee opties. De achtergrond wordt donker en alleen nodige informatie wordt getoond.
 
 ### Feedback medestudent
 
 "Dit is duidelijk beeldmateriaal over jouw interactie met een goede uitleg over de feedforward en feedback. Ook is het goede uitleg wat de progressive disclosure. Ik geef dit een dikke 10! Helemaal top, doe je goed!"
+
+Deze opdracht heeft mij geholpen beter in te zien wat feedback en feedforward nou eigenlijk inhoudt en hoe belangrijk het is om dit duidelijk te hebben. Dit ga ik meenemen in het vervolg.
