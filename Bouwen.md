@@ -153,3 +153,16 @@ De HTML en CSS zijn vrijwel hetzelfde behalve dat het in plaats van een ```<div>
 Zie [hier](https://codepen.io/Annevd/pen/bGzyqbB) de link naar mijn codepen.
 
 Ik heb geprobeerd dit ook zo te bouwen in mijn daadwerkelijke code maar tot nu toe is dat nog niet gelukt. Ik krijg de styling niet voor elkaar en sommige dingen overlappen. Omdat ik heel veel regels code heb en ook best veel dubbele dingen vind ik het lastig om dit goed te optimaliseren. Mocht het deze sprint niet meer lukken, weet ik in ieder geval voor een volgende keer hoe ik wél een goede popup kan maken met ```<dialog>``` en Javascript in plaats van een ```<div>``` met CSS en Id's.
+
+
+### 📆 18 december 2023
+
+Ik heb op basis van feedback van een tweedejaars die zei dat de leeslijstpagina een beetje druk was, de leeslijst knoppen boven de boeken weggehaald. Deze waren toch een beetje overbodig omdat deze knoppen al op de leeslijst homepage te vinden zijn. Zo oogt de pagina al iets rustiger.
+
+_**Before:**_
+
+![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/392c2c59-ecfc-4bdf-8c03-54638c7333b0)
+
+_**After:**_
+
+![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/47a41a9c-305a-4562-97f5-3d96f4c9be69)
