@@ -48,3 +48,11 @@ Ten eerste zei ze dat ze overweldigd was na het voor het eerst zien van mijn pag
 
 **Conclusie:**
 De pagina is misschien een beetje druk en overweldigend, maar de interactie werkte goed en was makkelijk om te vinden en gebruiken. Mijn geschreven scenario was duidelijk en ze wist meteen wat ze moest doen.
+
+## User Interface Design 📆 18-12-2023
+
+![Feedforward](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/1a17750a-57fe-4b37-be06-231df6d6bcda)
+
+Feedback medestudent
+
+Dit is duidelijk beeldmateriaal over jouw interactie met een goede uitleg over de feedforward en feedbackward. Ook is het goede uitleg wat de progressive disclosure. Ik geef dit een dikke 10! Helemaal top, doe je goed!
