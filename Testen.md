@@ -71,6 +71,9 @@ Nadat de gebruiker op het prullenbakje klikt, verschijnt er een popup waarin de 
 
 Deze opdracht heeft mij geholpen beter in te zien wat feedback en feedforward nou eigenlijk inhoudt en hoe belangrijk het is om dit duidelijk te hebben. Dit ga ik meenemen in het vervolg.
 
+## Lighthouse test 📆 19-12-2023
+
+Op elke pagina heb ik een lighthouse test uitgevoerd waar allemaal hetzelfde resultaat uitkwam. Namelijk dat veel buttons nog geen accessible name hadden. Om dit op te lossen en de score naar 100 te maken heb ik alle knoppen een toepasselijke ```aria-label: ...;``` gegeven. Nu komt de score uit op 100.
+
 ![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/6c02334b-88c4-4da8-85f8-9f26ebe0c5d3)
 ![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/f1d3d967-79b2-4215-b8c2-4f55bb551679)
-
