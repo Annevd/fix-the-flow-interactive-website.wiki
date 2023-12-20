@@ -99,3 +99,19 @@ _Je kan naar:_
 * een venster  om een boek te verwijderen
 * een boek toevoegen aan een lijst 
 * een venster met meer boeken van de auteur
+
+_**4. Feedback tweedejaars**_
+
+Over de micro interactie heb ik geen feedback gekregen. Echter over de rest van mijn design heb ik een aantal punten feedback gekregen die we samen uitgetekend hebben.
+
+* Op groot scherm het menu vast open zetten aan de linkerkant, op mobiel scherm wel nog steeds hamburgermenu.
+* Op groot scherm de pagina meer margin links en rechts geven en centreren, ook de navigatie. (zie [bol.com](bol.com) als voorbeeld)
+* Het OBA logo in de navigatiebar
+* I.p.v. "terug naar mijn lijsten", duidelijker zoals "mijn lijsten/**lijst 1**"
+* De plus knop minder primair maken, dus meer zoals een link en minder als een grote knop.
+* Het prullenbakje links uitlijnen zodat hij ín het hokje van het boek valt.
+* Wat als er nog geen boeken op de lijst staan? (zero state): donkergrijze vakjes die toekomstige boeken moeten voorstellen met in het eerste vakje een plus met daaronder de tekst "voeg boek toe".
+
+![IMG_8813](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/64dbe310-12b0-413d-902f-ced9dc44f490)
+![IMG_8814](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/359dcdd2-6f3d-433b-bf66-f48578d07792)
+
