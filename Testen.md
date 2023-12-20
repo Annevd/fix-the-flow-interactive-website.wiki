@@ -77,3 +77,25 @@ Op elke pagina heb ik een lighthouse test uitgevoerd waar allemaal hetzelfde res
 
 ![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/6c02334b-88c4-4da8-85f8-9f26ebe0c5d3)
 ![image](https://github.com/Annevd/fix-the-flow-interactive-website/assets/144004647/f1d3d967-79b2-4215-b8c2-4f55bb551679)
+
+## Opdracht: Zero state 📆 20-12-2023
+
+_**1. Wat is er?**_
+
+De OBA website waar je een lijst heb met opgeslagen boeken kan zien. Je kan zoeken naar boeken en de boeken sorteren. Je bent ingelogd op een account waar je kan zien hoelang je al lid bent van de OBA. Ook is er een navigatie om te navigeren naar andere pagina's. Er zijn knoppen om een boek toe te voegen aan een lijst en om een boek te verwijderen van een lijst. Ook is er een pagination om naar een volgende pagina te wisselen en om dark mode toe te passen.
+
+_**2. Waar ben je?**_
+
+Ik ben op de OBA website in een leeslijst en ik kan als ik wil terug naar een algemeen scherm met mijn lijsten.
+
+_**3. Waar kan je naartoe?**_
+
+_Je kan naar:_
+
+* een overzicht van al mijn lijsten
+* de volgende of vorige pagina
+* de pagina van elk individueel boek
+* een navigatie menu
+* een venster  om een boek te verwijderen
+* een boek toevoegen aan een lijst 
+* een venster met meer boeken van de auteur
