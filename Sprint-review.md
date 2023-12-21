@@ -21,7 +21,7 @@ _**Tops**_
 - Het werkt goed.
 - Goed compact gedefinieerd.
 
-## **Wat ging goed**
+## **Wat ging goed?**
 - De interactie met Javascript
 - Deeltaak UI events
 - Wireflow schetsen
